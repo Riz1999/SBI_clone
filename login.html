@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OnlineSBI – Simple Clone (Demo)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__logo">
+            <img src="SBI_Logo-removebg-preview.png" alt="SBI Logo" />
+          </div>
+          <div class="brand__text">
+            <strong>State Bank of India</strong>
+            <span class="brand__sub">OnlineSBI </span>
+          </div>
+        </div>
+
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          ☰
+        </button>
+
+        <nav id="primary-nav" class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#downloads">Downloads</a></li>
+            <li><a href="#links">Useful Links</a></li>
+          </ul>
+        </nav>
+
+        <div class="cta">
+          <a class="btn btn--outline" href="#login-personal">Personal Login</a>
+          <a class="btn btn--primary" href="#login-corporate">Corporate Login</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Notice -->
+    <section class="notice" role="region" aria-label="Important Notice">
+      <div class="container notice__inner">
+        <p>
+          If slowness is observed during Login Page loading, please refresh the
+          page for better experience. SBI never asks for confidential
+          information such as PIN and OTP from customers. Do not share personal
+          information.
+        </p>
+        <button class="notice__dismiss" aria-label="Dismiss notice">✕</button>
+      </div>
+    </section>
+
+    <!-- Main -->
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <h1>Personal Banking</h1>
+            <p>
+              SBI's internet banking portal provides personal banking services
+              that give you complete control over your banking needs online.
+            </p>
+            <div class="hero__actions">
+              <a id="login-personal" class="btn btn--primary" href="#">Login</a>
+              <a class="btn btn--ghost" href="#">New User Registration</a>
+            </div>
+          </div>
+          <div class="hero__content hero__content--alt">
+            <h1>Corporate Banking</h1>
+            <p>
+              Administer and manage non-personal accounts on our business banking
+              platform.
+            </p>
+            <div class="hero__actions">
+              <a id="login-corporate" class="btn btn--primary" href="#">Login</a>
+              <a class="btn btn--ghost" href="#">New Corporate Registration</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Actions -->
+      <section id="services" class="cards">
+        <div class="container">
+          <h2>Quick Actions</h2>
+          <div class="card-grid">
+            <a class="card" href="#">
+              <h3>Register Complaint of Unauthorized Transaction</h3>
+              <p>Report suspicious activities instantly.</p>
+            </a>
+            <a class="card" href="#">
+              <h3>Block ATM Card</h3>
+              <p>Secure your account in case of loss.</p>
+            </a>
+            <a class="card" href="#">
+              <h3>Doorstep Banking</h3>
+              <p>Avail services at your doorstep.</p>
+            </a>
+            <a class="card" href="#">
+              <h3>SB Collect</h3>
+              <p>Easy collections for institutions.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Useful Links -->
+      <section id="links" class="links">
+        <div class="container">
+          <h2>More Useful Links</h2>
+          <ul class="links__list">
+            <li><a href="#">SBI General Insurance</a></li>
+            <li><a href="#">SBI Mutual Fund</a></li>
+            <li><a href="#">SBI Card</a></li>
+            <li><a href="#">RBI Retail Direct portal</a></li>
+            <li><a href="#">Aadhaar Seeding Service</a></li>
+            <li><a href="#">Loan Repayment via Digital Mode (ePay)</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>
+          © State Bank of India — Demo clone for educational purposes. Not
+          affiliated with SBI.
+        </p>
+        <p>
+          Source reference:
+          <a
+            href="https://www.onlinesbi.sbi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >OnlineSBI website</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
